@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#262421">
+  <title>One last move</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="game.js" defer></script>
+</head>
+<body>
+<main class="game">
+  <header class="player"><span class="avatar black">♟</span><div><strong>NeemeM</strong><span class="rating">1384</span></div><time>0:11.4</time></header>
+  <p id="hint" aria-live="polite">White to move. Tap the rook on e5.</p>
+  <div id="board" aria-label="Chessboard, White at the bottom"></div>
+  <footer class="player"><span class="avatar white">♟</span><div><strong>JaydGod</strong><span class="rating">1373</span></div><time class="white-clock">0:20</time></footer>
+  <p class="move-number">35. White to move</p>
+</main>
+<dialog id="result" aria-labelledby="result-title">
+  <div class="result-inner">
+    <button class="close" aria-label="Close and replay">×</button>
+    <header class="result-heading"><h1 id="result-title">White Won</h1><h2>by Checkmate</h2><p>vs <strong>NeemeM</strong> <span class="timer-icon">◷</span></p></header>
+    <article class="advert" aria-label="A very personal car advertisement">
+      <span class="ad-label">AD ⓘ</span>
+      <h2>The blue Bronco Sport.</h2>
+      <img src="assets/bronco.svg" alt="Blue-gray Bronco Sport with intact windows, in front of mountains" width="360" height="210">
+      <p>All four windows intact.</p>
+    </article>
+    <p class="remove-ads">⊘ <span>Remove Ads? Never.</span></p>
+    <div class="replay-actions"><button class="secondary" data-reset>Rematch</button><button class="secondary" data-reset>Replay</button></div>
+    <div class="result-rating"><span>ϟ</span> 1373 <small>JaydGod</small></div>
+    <div class="message"><span class="gift-mark" aria-hidden="true">♜</span><p>Good game. Here’s to more chess, more ice cream, and fewer surprises.<br><strong>Happy Secret Santa!</strong></p></div>
+    <div class="stats" aria-label="Game review highlights"><div><b>★ 8</b><span>Best</span></div><div><b>● 6</b><span>Excellent</span></div><div class="blunder"><b>⁇ 1</b><span>Blunder</span></div></div>
+    <details class="review"><summary>★ Game Review</summary><p><strong>35. Rg5#</strong><br>One last move. A very well-targeted ad.</p><button class="secondary" data-reset>Play it again</button></details>
+  </div>
+</dialog>
+</body>
+</html>
