@@ -12,7 +12,7 @@ function renderBoard() {
     const square = 'abcdefgh'[file]+rank;
     const piece = position[square];
     const cell = document.createElement(square==='e5'||square==='g5'?'button':'div');
-    cell.className='square'+((file+rank)%2===0?' dark':'');
+    cell.className='square'+((file+rank)%2!==0?' dark':'');
     cell.dataset.square=square;
     if(cell.tagName==='BUTTON') cell.setAttribute('aria-label',square==='e5'?'Select rook on e5':'Move rook to g5');
     if(piece){const span=document.createElement('span');span.className='piece'+(piece===piece.toUpperCase()?' white':'');span.textContent=symbols[piece.toLowerCase()];cell.append(span);if(cell.tagName!=='BUTTON')cell.setAttribute('aria-label',`${piece===piece.toUpperCase()?'White':'Black'} ${names[piece.toLowerCase()]} on ${square}`);}
