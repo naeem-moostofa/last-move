@@ -11,7 +11,7 @@ function drawBoard(target,position,interactive=false){
   const cell=document.createElement(interactive&&['e5','g5'].includes(square)?'button':'div');
   cell.className='square'+((file+rank)%2!==0?' dark':'');cell.dataset.square=square;
   if(cell.tagName==='BUTTON'){cell.type='button';cell.setAttribute('aria-label',square==='e5'?'Select rook on e5':'Move rook to g5');}
-  if(piece){const white=piece===piece.toUpperCase();const img=document.createElement('img');img.className='piece';img.src=`assets/${white?'w':'b'}${piece.toLowerCase()}.svg`;img.alt='';img.draggable=false;cell.append(img);if(cell.tagName!=='BUTTON')cell.setAttribute('aria-label',`${white?'White':'Black'} ${names[piece.toLowerCase()]} on ${square}`);}
+  if(piece){const white=piece===piece.toUpperCase();const img=document.createElement('img');img.className='piece';img.src=`assets/neo/${white?'w':'b'}${piece.toLowerCase()}.png`;img.alt='';img.draggable=false;cell.append(img);if(cell.tagName!=='BUTTON')cell.setAttribute('aria-label',`${white?'White':'Black'} ${names[piece.toLowerCase()]} on ${square}`);}
   if(file===0){const label=document.createElement('span');label.className='coord rank';label.textContent=rank;cell.append(label);}
   if(rank===1){const label=document.createElement('span');label.className='coord file';label.textContent='abcdefgh'[file];cell.append(label);}
   target.append(cell);
@@ -46,7 +46,7 @@ async function openReview(){try{if(!reviewData){const response=await fetch('game
 document.querySelector('#review-button').addEventListener('click',openReview);document.querySelector('#open-review').addEventListener('click',openReview);document.querySelectorAll('[data-step]').forEach(button=>button.addEventListener('click',()=>{reviewIndex=button.dataset.step==='start'?0:button.dataset.step==='end'?69:Math.max(0,Math.min(69,reviewIndex+(button.dataset.step==='next'?1:-1)));renderReview();}));
 function closeReview(){review.close();if(!result.open)document.body.classList.remove('modal-open');}document.querySelector('#close-review').addEventListener('click',closeReview);review.addEventListener('cancel',event=>{event.preventDefault();closeReview();});
 document.querySelector('.share').addEventListener('click',async()=>{const data={title:'One last move',url:location.href};try{if(navigator.share)await navigator.share(data);else{await navigator.clipboard.writeText(data.url);document.querySelector('#share-status').textContent='Link copied';}}catch(e){if(e.name!=='AbortError')document.querySelector('#share-status').textContent='Share this page using your browser’s share button.';}});
-function capturedPieces(selector,side,types,advantage='') {const host=document.querySelector(selector);host.replaceChildren();for(const type of types){const img=document.createElement('img');img.src=`assets/${side}${type}.svg`;img.alt='';host.append(img);}if(advantage){const label=document.createElement('span');label.textContent=advantage;host.append(label);}}
+function capturedPieces(selector,side,types,advantage='') {const host=document.querySelector(selector);host.replaceChildren();for(const type of types){const img=document.createElement('img');img.src=`assets/neo/${side}${type}.png`;img.alt='';host.append(img);}if(advantage){const label=document.createElement('span');label.textContent=advantage;host.append(label);}}
 capturedPieces('header.player .captured','w','pnnbbrq');
 capturedPieces('footer.player .captured','b','ppppnnbbrq','+3');
 drawBoard(board,initial,true);
