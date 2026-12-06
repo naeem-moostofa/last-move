@@ -39,5 +39,5 @@
 
 .coach-message .message{margin-left:0}.coach-message .message::before{display:none}
 
-.coach-portrait{display:block;flex:0 0 76px;width:76px;height:90px;object-fit:contain;align-self:flex-end;margin-right:7px}.coach-message .message{margin-left:3px}.coach-message .message::before{display:block}
+.coach-portrait{display:block;flex:0 0 76px;width:76px;height:90px;object-fit:contain;object-position:center bottom;align-self:flex-end;margin-right:7px}.coach-message .message{margin-left:3px}.coach-message .message::before{display:block}
 @media(max-width:359px){.coach-portrait{flex-basis:58px;width:58px;height:76px;margin-right:4px}}

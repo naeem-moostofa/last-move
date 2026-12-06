@@ -8,4 +8,4 @@ These third-party brand assets are not original artwork by this gift project. Or
 
 Default pawn avatar: unchanged GIF from https://github.com/aiming-lab/WebHarbor/blob/main/sites/chess_com/static/icons/noavatar_l.gif (mirror of the Chess.com default avatar).
 
-Coach David: unchanged Chess.com navigation SVG mirrored at https://github.com/aiming-lab/WebHarbor/blob/main/sites/chess_com/static/icons/nav/coach-david.svg . This is the head portrait, not the full torso illustration seen in some game-over screens.
+Coach David: unchanged full bust PNG (600 × 600), including jacket and shoulders, mirrored at https://github.com/MonroyoJp/report/blob/HEAD/img/coachdavid.png . Chess.com’s original asset URL is https://assets-coaches.chess.com/image/coachdavid.png . Replaces the navigation-only head icon.
