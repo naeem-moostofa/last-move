@@ -33,7 +33,7 @@ board.addEventListener('click',event=>{
   finished=true;const origin=board.querySelector('[data-square=e5]'),rook=origin.querySelector('.piece');const width=cell.getBoundingClientRect().width;
   cell.classList.remove('target');cell.classList.add('last-move');origin.classList.remove('selected');origin.classList.add('last-move');cell.append(rook);playMoveSound();
   if(!reducedMotion.matches)moveAnimation=rook.animate([{transform:`translateX(${-2*width}px)`},{transform:'translateX(0)'}],{duration:220,easing:'cubic-bezier(.2,.7,.3,1)'});
-  board.querySelector('[data-square=g4]').classList.add('in-check');hint.innerHTML='35. Rg5# · Checkmate';document.querySelector('#last-notation').hidden=false;
+  const mateBadge=document.createElement('span');mateBadge.className='winner-badge mate-badge';mateBadge.textContent='#';mateBadge.setAttribute('aria-label','Black is checkmated');board.querySelector('[data-square=g4]').append(mateBadge);hint.innerHTML='35. Rg5# · Checkmate';document.querySelector('#last-notation').hidden=false;
   celebrate();revealTimer=setTimeout(showResult,reducedMotion.matches?120:950);
  }
 });

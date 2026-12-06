@@ -34,3 +34,5 @@
 /* Clock digits use the UI font, with sufficient ascender/descender room. */
 .player time{font-family:Arial,Helvetica,sans-serif;font-size:28px;font-weight:600;line-height:1.25;letter-spacing:0;height:44px;min-width:99px;padding:4px 9px;overflow:visible;align-items:center}.player time span{display:block;line-height:1.25}.white-clock svg{width:19px;height:19px}.avatar img{object-fit:cover}
 @media(max-width:359px){.player time{font-size:25px;min-width:87px;height:42px;padding:4px 7px}}
+
+.mate-badge{background:#e45b52;font:700 18px/1 Arial,sans-serif}
