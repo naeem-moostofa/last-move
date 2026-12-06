@@ -25,15 +25,15 @@ function celebrate(){
  for(let i=0;i<32;i++){const part=document.createElement('i');part.style.setProperty('--x',`${(i*37)%100}%`);part.style.setProperty('--drift',`${(i%2?1:-1)*(15+i%50)}px`);part.style.setProperty('--delay',`${i%6*.025}s`);part.style.setProperty('--color',['#a8cf65','#f7dc6a','#fff','#81b64c'][i%4]);confetti.append(part);}
 }
 function showResult(){result.showModal();result.scrollTop=0;document.body.classList.add('modal-open');}
-function reset(){clearTimeout(revealTimer);moveAnimation?.cancel();selected=finished=false;result.close();review.close();document.body.classList.remove('modal-open');document.querySelector('#confetti').replaceChildren();document.querySelector('#last-notation').hidden=true;document.querySelector('#share-status').textContent='';drawBoard(board,initial,true);hint.innerHTML='White to move.<br><strong>Tap the rook on e5.</strong>';board.querySelector('[data-square=e5]').focus({preventScroll:true});}
+function reset(){clearTimeout(revealTimer);moveAnimation?.cancel();selected=finished=false;result.close();review.close();document.body.classList.remove('modal-open');document.querySelector('#confetti').replaceChildren();document.querySelector('#last-notation').hidden=true;document.querySelector('#share-status').textContent='';drawBoard(board,initial,true);hint.innerHTML='White to move · Tap the rook on e5';board.querySelector('[data-square=e5]').focus({preventScroll:true});}
 board.addEventListener('click',event=>{
  const cell=event.target.closest('[data-square]');if(!cell||finished)return;
- if(cell.dataset.square==='e5'){selected=!selected;cell.classList.toggle('selected',selected);cell.setAttribute('aria-pressed',String(selected));board.querySelector('[data-square=g5]').classList.toggle('target',selected);hint.innerHTML=selected?'One move to finish it.<br><strong>Tap g5.</strong>':'White to move.<br><strong>Tap the rook on e5.</strong>';}
+ if(cell.dataset.square==='e5'){selected=!selected;cell.classList.toggle('selected',selected);cell.setAttribute('aria-pressed',String(selected));board.querySelector('[data-square=g5]').classList.toggle('target',selected);hint.innerHTML=selected?'Move the rook to g5':'White to move · Tap the rook on e5';}
  else if(cell.dataset.square==='g5'&&selected){
   finished=true;const origin=board.querySelector('[data-square=e5]'),rook=origin.querySelector('.piece');const width=cell.getBoundingClientRect().width;
   cell.classList.remove('target');cell.classList.add('last-move');origin.classList.remove('selected');origin.classList.add('last-move');cell.append(rook);playMoveSound();
   if(!reducedMotion.matches)moveAnimation=rook.animate([{transform:`translateX(${-2*width}px)`},{transform:'translateX(0)'}],{duration:220,easing:'cubic-bezier(.2,.7,.3,1)'});
-  board.querySelector('[data-square=g4]').classList.add('in-check');hint.innerHTML='<strong>35. Rg5#</strong><br>Checkmate.';document.querySelector('#last-notation').hidden=false;
+  board.querySelector('[data-square=g4]').classList.add('in-check');hint.innerHTML='35. Rg5# · Checkmate';document.querySelector('#last-notation').hidden=false;
   celebrate();revealTimer=setTimeout(showResult,reducedMotion.matches?120:950);
  }
 });

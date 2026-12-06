@@ -16,3 +16,17 @@
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}#confetti{display:none}}
 
 .captured{display:flex;align-items:center;letter-spacing:0;gap:0}.captured img{height:17px;width:14px;margin-right:-5px;opacity:.65}.captured span{margin-left:8px}
+
+/* Quiet app chrome: compact player rows, tabular clocks and actual icon shapes. */
+.game-top{height:42px;padding:0 12px;justify-content:space-between;border-bottom:1px solid #ffffff04}
+.game-title{display:flex;align-items:center;gap:5px;font:600 14px ChessSans,Arial,sans-serif;color:#c7c5c1}.game-title svg{color:#9c9a95;width:17px;height:21px}
+.game-top .icon-button{width:36px;height:36px;color:#918e88}.game-top .icon-button svg{width:21px;height:21px}
+.player{min-height:68px;padding:10px 8px;gap:9px}.player-info>div:first-child{display:flex;align-items:center;gap:4px;white-space:nowrap}
+.player strong{font:600 16px/1.15 ChessSans,Arial,sans-serif}.player .rating{font:400 13px/1.2 Arial,sans-serif;color:#a9a6a2}.flag{font-size:12px}
+.avatar,.avatar.white{position:relative;width:42px;height:42px;border-radius:4px;background:#dedddb}.avatar img{display:block;width:100%;height:100%;opacity:1;border-radius:4px}.online-dot{position:absolute;right:-3px;bottom:-3px;width:12px;height:12px;border-radius:50%;background:#81b64c;border:2px solid #262421}
+.player time{height:43px;min-width:99px;padding:5px 9px;background:#191816;border-radius:4px;color:#a4a19d;font:400 30px/1 ChessSans,Arial,sans-serif;font-variant-numeric:tabular-nums;letter-spacing:.3px}.player .white-clock{background:#f0efec;color:#292724}.white-clock svg{width:20px;height:20px;flex-shrink:0}.player time span{min-width:0}
+.captured{margin-top:4px;height:17px;gap:0}.captured img{width:17px;height:17px;margin-right:-6px;opacity:.85}footer.player .captured img{filter:brightness(1.6)}.captured span{font:400 12px Arial;color:#aaa7a1;margin-left:8px}
+.move-strip{min-height:41px;padding:7px 12px;gap:17px;background:#211f1c;border-top:1px solid #ffffff03;border-bottom:1px solid #ffffff03;font:400 15px/1.3 ChessSans,Arial,sans-serif}.move-strip .previous-move{border-radius:3px;padding:3px 7px;background:#45423d;font-weight:600}
+.move-hint{min-height:20px;margin:16px 12px 12px;text-align:center;color:#b2afa9;font:400 14px/1.4 ChessSans,Arial,sans-serif}
+.board-actions{display:flex;justify-content:center;gap:36px;padding:0 12px 14px}.board-actions button{display:flex;align-items:center;justify-content:center;gap:7px;width:auto;min-width:88px;height:44px;padding:0 8px;border:0;border-radius:5px;background:transparent;color:#a6a29c;font:400 13px ChessSans,Arial,sans-serif}.board-actions button svg{width:20px;height:20px;flex-shrink:0}.board-actions button:active{background:#ffffff08;color:#fff}
+@media(max-width:359px){.player{gap:6px;padding-inline:6px}.player strong{font-size:14px}.player .rating{font-size:12px}.player time{font-size:27px;min-width:87px;padding:5px 7px}.avatar,.avatar.white{width:38px;height:38px}.flag{display:none}}
