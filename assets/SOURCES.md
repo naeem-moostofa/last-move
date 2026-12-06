@@ -7,3 +7,5 @@ Neo chess pieces: unchanged PNG copies from https://github.com/GiorgioMegrelli/c
 These third-party brand assets are not original artwork by this gift project. Original custom SVG pieces and the OFL Montserrat font are retained as historical alternatives.
 
 Default pawn avatar: unchanged GIF from https://github.com/aiming-lab/WebHarbor/blob/main/sites/chess_com/static/icons/noavatar_l.gif (mirror of the Chess.com default avatar).
+
+Coach David: unchanged Chess.com navigation SVG mirrored at https://github.com/aiming-lab/WebHarbor/blob/main/sites/chess_com/static/icons/nav/coach-david.svg . This is the head portrait, not the full torso illustration seen in some game-over screens.
