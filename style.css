@@ -36,3 +36,5 @@
 @media(max-width:359px){.player time{font-size:25px;min-width:87px;height:42px;padding:4px 7px}}
 
 .mate-badge{background:#e45b52;font:700 18px/1 Arial,sans-serif}
+
+.coach-message .message{margin-left:0}.coach-message .message::before{display:none}
